@@ -5,7 +5,7 @@ Curso en Python con una sola pregunta: **¿los bancos más líquidos prestan má
 | # | Lección | Problema que resuelve | Estado |
 |---|---|---|---|
 | 1 | Regresión simple | Resumir la relación y medir su incertidumbre | Lista |
-| 2 | Regresión múltiple y variable omitida | Los bancos líquidos son distintos en otras cosas | |
+| 2 | Regresión múltiple y variable omitida | Los bancos líquidos son distintos en otras cosas | Lista |
 | 3 | Inferencia robusta y bootstrap | La varianza no es constante | |
 | 4 | Forma funcional: logs, cuadrados, interacciones, atípicos | La relación puede no ser una recta | |
 | 5 | Panel y efectos fijos | Diferencias permanentes entre bancos y choques comunes | |
@@ -22,6 +22,7 @@ Las lecciones 10 y 11 dependen de encontrar un instrumento y un diseño creíble
 ## Archivos
 
 - `leccion_01_regresion_simple.ipynb`: notebook ejecutado, con preguntas, ejercicios y respuestas.
+- `leccion_02_regresion_multiple.ipynb`: controles, sesgo por variable omitida y malos controles, con ejercicios resueltos.
 - `leccion_01_mco_a_mano.xlsx`: la misma regresión con fórmulas explícitas.
 - `datos/panel_bancos.csv`: panel mensual de 23 bancos, enero de 2003 a noviembre de 2026.
 - `preparar_datos.py`: reconstruye los datos desde `jp1309/bancos`.
